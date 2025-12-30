@@ -1,8 +1,11 @@
 import React from 'react'
+import Navbar from './components/Navbar'
 
 function App() {
   return (
-    <div className='flex justify-center items-center text-3xl font-bold text-green-500'>BISMILLAH</div>
+    <div className='p-1 px-2 bg-[#F1F1F3]'>
+      <Navbar/>
+    </div>
   )
 }
 
