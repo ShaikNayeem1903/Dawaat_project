@@ -6,7 +6,7 @@ import BIRYANI_TEXT_LOGO from '../assets/biryani_text_black.png'
 function Navbar() {
   return (
    <>
-   <div className='container flex justify-between items-center'>
+   <div className='container flex justify-between items-center bg-[#FFF9E9]'>
      <div className='flex items-center gap-2.5'>
         <img src={ZKS_Logo} className='w-12 h-12 object-cover'/>
         <div className='flex flex-col gap-1 items-start -mt-1'>
